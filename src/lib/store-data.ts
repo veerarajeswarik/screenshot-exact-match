@@ -35,7 +35,7 @@ export const categories: StoreCategory[] = [
   { slug: "induction", name: "Induction Cooktops", tamilName: "இண்டக்ஷன் அடுப்புகள்", image: "/images/induction-cooktop.png" },
   { slug: "appliances", name: "Home Appliances", tamilName: "வீட்டு உபகரணங்கள்", image: "/images/mixer-grinder.png" },
   { slug: "storage", name: "Storage Containers", tamilName: "சேமிப்பு டப்பாக்கள்", image: "/images/storage-containers.png" },
-  { slug: "chimneys", name: "Kitchen Chimneys", tamilName: "சமையலறை புகைபோக்கிகள்" },
+  { slug: "chimneys", name: "Kitchen Chimneys", tamilName: "சமையலறை புகைபோக்கிகள்", image: "/images/kitchen-chimney.png" },
 ];
 
 export const products: StoreProduct[] = [
@@ -162,6 +162,35 @@ export const products: StoreProduct[] = [
     specs: [{ label: "Capacity", value: "2 litres" }, { label: "Construction", value: "Tri-ply steel" }, { label: "Use", value: "Gas and induction" }],
     stock: "available",
     newest: true,
+  },
+  {
+    id: "chimney-01",
+    slug: "wall-mount-kitchen-chimney",
+    name: "Wall-Mount Kitchen Chimney",
+    tamilName: "சுவர் பொருத்தும் சமையலறை புகைபோக்கி",
+    brand: "Butterfly",
+    category: "chimneys",
+    price: 9990,
+    image: "/images/kitchen-chimney.png",
+    description: "A wall-mount chimney concept for keeping cooking spaces clear and comfortable.",
+    tamilDescription: "சமையலறை இடத்தைத் தெளிவாகவும் வசதியாகவும் வைத்திருக்க உதவும் சுவர் பொருத்தும் புகைபோக்கி.",
+    specs: [{ label: "Mount", value: "Wall mount" }, { label: "Finish", value: "Stainless steel" }, { label: "Use", value: "Kitchen ventilation" }],
+    stock: "available",
+    newest: true,
+  },
+  {
+    id: "accessories-01",
+    slug: "everyday-kitchen-organiser-set",
+    name: "Everyday Kitchen Organiser Set",
+    tamilName: "அன்றாட சமையலறை ஒழுங்கமைப்புத் தொகுப்பு",
+    brand: "Ravi Select",
+    category: "kitchen-accessories",
+    price: 890,
+    image: "/images/storage-containers.png",
+    description: "A compact set of everyday organisers for keeping small kitchen essentials together.",
+    tamilDescription: "சிறிய சமையலறை அத்தியாவசியங்களை ஒரே இடத்தில் வைக்க உதவும் சிறிய ஒழுங்கமைப்புத் தொகுப்பு.",
+    specs: [{ label: "Pieces", value: "4-piece set" }, { label: "Material", value: "Steel and food-safe lids" }, { label: "Use", value: "Kitchen organisation" }],
+    stock: "available",
   },
 ];
 
