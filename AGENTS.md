@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Storefront URLs belong in TanStack file-based route modules, with shared page UI in `src/components/storefront`; this keeps destinations typed and common shopping views consistent.

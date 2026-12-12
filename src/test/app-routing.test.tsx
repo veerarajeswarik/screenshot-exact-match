@@ -14,4 +14,26 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each([
+    "/shop",
+    "/wishlist",
+    "/cart",
+    "/account",
+    "/about",
+    "/locations",
+    "/contact",
+    "/faq",
+    "/privacy",
+    "/terms",
+    "/product/everyday-steel-vessel-set",
+    "/checkout",
+    "/order-confirmation",
+  ])("matches the storefront page at %s", (path) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    const matches = router.matchRoutes(path);
+
+    expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
 });
